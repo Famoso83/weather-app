@@ -22,6 +22,14 @@ def get_weather(city_name):
     else:
         print("City not found or an error occurred!")
 
+
+
+
+
+
+
+
+
 if __name__ == "__main__":
     city = input("Enter the name of the city: ")
     get_weather(city)
